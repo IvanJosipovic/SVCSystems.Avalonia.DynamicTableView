@@ -3,7 +3,7 @@
     "resultDirectory": "./TestResults"
   },
   "commandLineOptions": {
-    "coverage": false,
+    "coverage": true,
     "crashdump": true,
     "hangdump": true,
     "hangdump-timeout": "30s",
@@ -11,7 +11,7 @@
   },
   "codeCoverage": {
     "Configuration": {
-      "Format": "xml"
+      "Format": "cobertura"
     }
   },
   "xUnit": {
