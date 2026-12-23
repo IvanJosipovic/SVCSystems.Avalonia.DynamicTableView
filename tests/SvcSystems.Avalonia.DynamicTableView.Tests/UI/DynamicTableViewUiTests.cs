@@ -1081,7 +1081,7 @@ public sealed class DynamicTableViewUiTests
     }
 
     [AvaloniaFact]
-        public void Restored_table_headers_remain_visible_after_switching_tabs()
+    public void Restored_table_headers_remain_visible_after_switching_tabs()
     {
         using SourceCache<DynamicTableViewTestRow, string> cache = new(static row => row.Id);
         using var source = DynamicTableViewTestData.CreateSource(cache);
@@ -1608,7 +1608,7 @@ public sealed class DynamicTableViewUiTests
             Assert.True(table.Columns[1].ActualWidth > initialSecondStarWidth,
                 "Dragging right on the divider between first and second Star should widen the second Star column.");
             Assert.True(table.Columns[0].ActualWidth < initialFirstStarWidth);
-            
+
             // Both columns retain their native Auto allocation request.
             Assert.Equal(GridUnitType.Auto, table.Columns[2].Width.GridUnitType);
             Assert.Equal(GridUnitType.Auto, table.Columns[3].Width.GridUnitType);
@@ -1616,7 +1616,7 @@ public sealed class DynamicTableViewUiTests
             // The second Star column should now be in Pixel mode (manually sized)
             Assert.Equal(GridUnitType.Pixel, source.Columns[1].Width.GridUnitType);
             Assert.Equal(GridUnitType.Pixel, table.Columns[1].Width.GridUnitType);
-            
+
             Assert.Equal(GridUnitType.Star, source.Columns[0].Width.GridUnitType);
             Assert.Equal(GridUnitType.Star, table.Columns[0].Width.GridUnitType);
         }
@@ -1680,7 +1680,7 @@ public sealed class DynamicTableViewUiTests
             // The Star column (index 0) should widen
             Assert.True(table.Columns[0].ActualWidth > initialStarWidth,
                 "Dragging right on the divider before Auto should widen the Star column.");
-            
+
             Assert.Equal(GridUnitType.Auto, table.Columns[1].Width.GridUnitType);
             Assert.Equal(GridUnitType.Auto, table.Columns[2].Width.GridUnitType);
 
@@ -1748,7 +1748,7 @@ public sealed class DynamicTableViewUiTests
             // The Star column (index 0) should widen
             Assert.True(table.Columns[0].ActualWidth > initialStarWidth,
                 "Dragging right on the divider before Auto should widen the Star column.");
-            
+
             Assert.Equal(GridUnitType.Auto, table.Columns[1].Width.GridUnitType);
             Assert.Equal(GridUnitType.Auto, table.Columns[2].Width.GridUnitType);
 
@@ -1819,13 +1819,13 @@ public sealed class DynamicTableViewUiTests
             Assert.True(table.Columns[1].ActualWidth > initialSecondStarWidth,
                 "Dragging right on the right side of the second Star divider should also widen the second Star column.");
             Assert.True(table.Columns[0].ActualWidth < initialFirstStarWidth);
-            
+
             Assert.Equal(GridUnitType.Auto, table.Columns[2].Width.GridUnitType);
 
             // The second Star column should now be in Pixel mode (manually sized)
             Assert.Equal(GridUnitType.Pixel, source.Columns[1].Width.GridUnitType);
             Assert.Equal(GridUnitType.Pixel, table.Columns[1].Width.GridUnitType);
-            
+
             Assert.Equal(GridUnitType.Star, source.Columns[0].Width.GridUnitType);
             Assert.Equal(GridUnitType.Star, table.Columns[0].Width.GridUnitType);
         }

@@ -1,272 +1,285 @@
-<Styles xmlns="https://github.com/avaloniaui"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:local="using:SvcSystems.Avalonia.DynamicTableView"
-        x:Class="SvcSystems.Avalonia.DynamicTableView.DynamicTableViewTheme">
-  <Styles.Resources>
-    <x:Double x:Key="DynamicTableView.FlyoutSpacing">4</x:Double>
-    <x:Double x:Key="DynamicTableView.FilterFlyoutWidth">280</x:Double>
-    <Thickness x:Key="DynamicTableView.HeaderButtonPadding">4,0</Thickness>
-    <Thickness x:Key="DynamicTableView.HeaderPadding">4,6,4,6</Thickness>
-    <Thickness x:Key="DynamicTableView.CellPadding">4</Thickness>
-    <x:Double x:Key="DynamicTableView.HeaderIconSize">12</x:Double>
-    <!-- Microsoft Fluent System Icons (MIT); source: microsoft/fluentui-system-icons. -->
-    <StreamGeometry x:Key="DynamicTableView.SortAscendingGeometry">M7.14645 2.14645C7.34171 1.95118 7.65829 1.95118 7.85355 2.14645L10.8536 5.14645C11.0488 5.34171 11.0488 5.65829 10.8536 5.85355C10.6583 6.04882 10.3417 6.04882 10.1464 5.85355L8 3.70711V13.5C8 13.7761 7.77614 14 7.5 14C7.22386 14 7 13.7761 7 13.5V3.70711L4.85355 5.85355C4.65829 6.04882 4.34171 6.04882 4.14645 5.85355C3.95118 5.65829 3.95118 5.34171 4.14645 5.14645L7.14645 2.14645Z</StreamGeometry>
-    <StreamGeometry x:Key="DynamicTableView.SortDescendingGeometry">M7.14645 13.8536C7.34171 14.0488 7.65829 14.0488 7.85355 13.8536L10.8536 10.8536C11.0488 10.6583 11.0488 10.3417 10.8536 10.1464C10.6583 9.95118 10.3417 9.95118 10.1464 10.1464L8 12.2929V2.5C8 2.22386 7.77614 2 7.5 2C7.22386 2 7 2.22386 7 2.5V12.2929L4.85355 10.1464C4.65829 9.95118 4.34171 9.95118 4.14645 10.1464C3.95118 10.3417 3.95118 10.6583 4.14645 10.8536L7.14645 13.8536Z</StreamGeometry>
-    <StreamGeometry x:Key="DynamicTableView.FilterGeometry">M2 3.5C2 3.22386 2.22386 3 2.5 3H13.5C13.7761 3 14 3.22386 14 3.5C14 3.77614 13.7761 4 13.5 4H2.5C2.22386 4 2 3.77614 2 3.5ZM4 7.5C4 7.22386 4.22386 7 4.5 7H11.5C11.7761 7 12 7.22386 12 7.5C12 7.77614 11.7761 8 11.5 8H4.5C4.22386 8 4 7.77614 4 7.5ZM6 11.5C6 11.2239 6.22386 11 6.5 11H9.5C9.77614 11 10 11.2239 10 11.5C10 11.7761 9.77614 12 9.5 12H6.5C6.22386 12 6 11.7761 6 11.5Z</StreamGeometry>
+﻿<Styles
+    x:Class="SvcSystems.Avalonia.DynamicTableView.DynamicTableViewTheme"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:SvcSystems.Avalonia.DynamicTableView">
+    <Styles.Resources>
+        <x:Double x:Key="DynamicTableView.FlyoutSpacing">4</x:Double>
+        <x:Double x:Key="DynamicTableView.FilterFlyoutWidth">280</x:Double>
+        <Thickness x:Key="DynamicTableView.HeaderButtonPadding">4,0</Thickness>
+        <Thickness x:Key="DynamicTableView.HeaderPadding">4,6,4,6</Thickness>
+        <Thickness x:Key="DynamicTableView.CellPadding">4</Thickness>
+        <x:Double x:Key="DynamicTableView.HeaderIconSize">12</x:Double>
+        <!--  Microsoft Fluent System Icons (MIT); source: microsoft/fluentui-system-icons.  -->
+        <StreamGeometry x:Key="DynamicTableView.SortAscendingGeometry">M7.14645 2.14645C7.34171 1.95118 7.65829 1.95118 7.85355 2.14645L10.8536 5.14645C11.0488 5.34171 11.0488 5.65829 10.8536 5.85355C10.6583 6.04882 10.3417 6.04882 10.1464 5.85355L8 3.70711V13.5C8 13.7761 7.77614 14 7.5 14C7.22386 14 7 13.7761 7 13.5V3.70711L4.85355 5.85355C4.65829 6.04882 4.34171 6.04882 4.14645 5.85355C3.95118 5.65829 3.95118 5.34171 4.14645 5.14645L7.14645 2.14645Z</StreamGeometry>
+        <StreamGeometry x:Key="DynamicTableView.SortDescendingGeometry">M7.14645 13.8536C7.34171 14.0488 7.65829 14.0488 7.85355 13.8536L10.8536 10.8536C11.0488 10.6583 11.0488 10.3417 10.8536 10.1464C10.6583 9.95118 10.3417 9.95118 10.1464 10.1464L8 12.2929V2.5C8 2.22386 7.77614 2 7.5 2C7.22386 2 7 2.22386 7 2.5V12.2929L4.85355 10.1464C4.65829 9.95118 4.34171 9.95118 4.14645 10.1464C3.95118 10.3417 3.95118 10.6583 4.14645 10.8536L7.14645 13.8536Z</StreamGeometry>
+        <StreamGeometry x:Key="DynamicTableView.FilterGeometry">M2 3.5C2 3.22386 2.22386 3 2.5 3H13.5C13.7761 3 14 3.22386 14 3.5C14 3.77614 13.7761 4 13.5 4H2.5C2.22386 4 2 3.77614 2 3.5ZM4 7.5C4 7.22386 4.22386 7 4.5 7H11.5C11.7761 7 12 7.22386 12 7.5C12 7.77614 11.7761 8 11.5 8H4.5C4.22386 8 4 7.77614 4 7.5ZM6 11.5C6 11.2239 6.22386 11 6.5 11H9.5C9.77614 11 10 11.2239 10 11.5C10 11.7761 9.77614 12 9.5 12H6.5C6.22386 12 6 11.7761 6 11.5Z</StreamGeometry>
 
-  <ControlTheme x:Key="{x:Type local:DynamicTableViewHeader}" TargetType="local:DynamicTableViewHeader">
-    <Setter Property="HorizontalAlignment" Value="Stretch" />
-    <Setter Property="Template">
-      <ControlTemplate>
-        <Grid>
-          <Border Padding="{TemplateBinding Padding}" Background="Transparent">
-            <Grid ColumnDefinitions="*,Auto" HorizontalAlignment="Stretch" Background="Transparent">
-              <TextBlock Grid.Column="0"
-                         Text="{TemplateBinding HeaderText}"
-                         ToolTip.Tip="{TemplateBinding HeaderText}"
-                         TextTrimming="CharacterEllipsis"
-                         MinWidth="0"
-                         VerticalAlignment="Center" />
-              <StackPanel Grid.Column="1"
-                          Orientation="Horizontal"
-                          VerticalAlignment="Center">
-                <StackPanel Orientation="Horizontal"
-                            Margin="0"
-                            VerticalAlignment="Center"
-                            AutomationProperties.Name="{TemplateBinding SortAccessibleText}"
-                            IsVisible="{TemplateBinding HasSort}">
-                  <PathIcon Data="{StaticResource DynamicTableView.SortAscendingGeometry}"
-                            Width="{DynamicResource DynamicTableView.HeaderIconSize}"
-                            Height="{DynamicResource DynamicTableView.HeaderIconSize}"
-                            IsVisible="{TemplateBinding IsSortAscending}" />
-                  <PathIcon Data="{StaticResource DynamicTableView.SortDescendingGeometry}"
-                            Width="{DynamicResource DynamicTableView.HeaderIconSize}"
-                            Height="{DynamicResource DynamicTableView.HeaderIconSize}"
-                            IsVisible="{TemplateBinding IsSortDescending}" />
-                  <TextBlock Text="{TemplateBinding SortText}"
-                             VerticalAlignment="Center" />
-                </StackPanel>
-                <Button Name="PART_FilterButton"
-                        Classes="dynamic-table-view-filter-button"
-                        Padding="{DynamicResource DynamicTableView.HeaderButtonPadding}"
-                        AutomationProperties.Name="{x:Static local:DynamicTableViewResources.FilterAccessibleName}"
-                        ToolTip.Tip="{x:Static local:DynamicTableViewResources.FilterAccessibleName}"
-                        IsVisible="{TemplateBinding IsFilterEnabled}">
-                  <PathIcon Data="{StaticResource DynamicTableView.FilterGeometry}"
-                            Classes="dynamic-table-view-filter-icon"
-                            Width="{DynamicResource DynamicTableView.HeaderIconSize}"
-                            Height="{DynamicResource DynamicTableView.HeaderIconSize}"
-                            VerticalAlignment="Center" />
-                </Button>
-              </StackPanel>
-            </Grid>
-          </Border>
-          <Thumb Name="PART_ColumnResizeGrip"
-                 Classes="dynamic-table-view-column-resize-grip"
-                 Grid.ColumnSpan="2"
-                 Width="12"
-                 Margin="0,0,-6,0"
-                 Background="Transparent"
-                 HorizontalAlignment="Right"
-                 VerticalAlignment="Stretch"
-                 Cursor="SizeWestEast"
-                 IsVisible="{TemplateBinding IsResizeEnabled}" />
-        </Grid>
-      </ControlTemplate>
-    </Setter>
-  </ControlTheme>
+        <ControlTheme x:Key="{x:Type local:DynamicTableViewHeader}" TargetType="local:DynamicTableViewHeader">
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <Grid>
+                        <Border Padding="{TemplateBinding Padding}" Background="Transparent">
+                            <Grid
+                                HorizontalAlignment="Stretch"
+                                Background="Transparent"
+                                ColumnDefinitions="*,Auto">
+                                <TextBlock
+                                    Grid.Column="0"
+                                    MinWidth="0"
+                                    VerticalAlignment="Center"
+                                    Text="{TemplateBinding HeaderText}"
+                                    TextTrimming="CharacterEllipsis"
+                                    ToolTip.Tip="{TemplateBinding HeaderText}" />
+                                <StackPanel
+                                    Grid.Column="1"
+                                    VerticalAlignment="Center"
+                                    Orientation="Horizontal">
+                                    <StackPanel
+                                        Margin="0"
+                                        VerticalAlignment="Center"
+                                        AutomationProperties.Name="{TemplateBinding SortAccessibleText}"
+                                        IsVisible="{TemplateBinding HasSort}"
+                                        Orientation="Horizontal">
+                                        <PathIcon
+                                            Width="{DynamicResource DynamicTableView.HeaderIconSize}"
+                                            Height="{DynamicResource DynamicTableView.HeaderIconSize}"
+                                            Data="{StaticResource DynamicTableView.SortAscendingGeometry}"
+                                            IsVisible="{TemplateBinding IsSortAscending}" />
+                                        <PathIcon
+                                            Width="{DynamicResource DynamicTableView.HeaderIconSize}"
+                                            Height="{DynamicResource DynamicTableView.HeaderIconSize}"
+                                            Data="{StaticResource DynamicTableView.SortDescendingGeometry}"
+                                            IsVisible="{TemplateBinding IsSortDescending}" />
+                                        <TextBlock VerticalAlignment="Center" Text="{TemplateBinding SortText}" />
+                                    </StackPanel>
+                                    <Button Name="PART_FilterButton"
+                                        Padding="{DynamicResource DynamicTableView.HeaderButtonPadding}"
+                                        AutomationProperties.Name="{x:Static local:DynamicTableViewResources.FilterAccessibleName}"
+                                        Classes="dynamic-table-view-filter-button"
+                                        IsVisible="{TemplateBinding IsFilterEnabled}"
+                                        ToolTip.Tip="{x:Static local:DynamicTableViewResources.FilterAccessibleName}">
+                                        <PathIcon
+                                            Width="{DynamicResource DynamicTableView.HeaderIconSize}"
+                                            Height="{DynamicResource DynamicTableView.HeaderIconSize}"
+                                            VerticalAlignment="Center"
+                                            Classes="dynamic-table-view-filter-icon"
+                                            Data="{StaticResource DynamicTableView.FilterGeometry}" />
+                                    </Button>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+                        <Thumb Name="PART_ColumnResizeGrip"
+                            Grid.ColumnSpan="2"
+                            Width="12"
+                            Margin="0,0,-6,0"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Stretch"
+                            Background="Transparent"
+                            Classes="dynamic-table-view-column-resize-grip"
+                            Cursor="SizeWestEast"
+                            IsVisible="{TemplateBinding IsResizeEnabled}" />
+                    </Grid>
+                </ControlTemplate>
+            </Setter>
+        </ControlTheme>
 
-  <ControlTheme x:Key="{x:Type local:DynamicTableViewFilterFlyout}" TargetType="local:DynamicTableViewFilterFlyout">
-    <Setter Property="Width" Value="{DynamicResource DynamicTableView.FilterFlyoutWidth}" />
-    <Setter Property="Template">
-      <ControlTemplate>
-        <StackPanel Spacing="{DynamicResource DynamicTableView.FlyoutSpacing}"
-                    Width="{DynamicResource DynamicTableView.FilterFlyoutWidth}"
-                    HorizontalAlignment="Stretch">
-          <TextBlock Text="{TemplateBinding ColumnHeader}" FontWeight="SemiBold" />
-          <ComboBox Name="PART_OperatorBox"
-                    HorizontalAlignment="Stretch"
-                    ItemsSource="{TemplateBinding OperatorChoices}"
-                    SelectedItem="{Binding SelectedOperatorChoice, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}">
-            <ComboBox.ItemTemplate>
-              <DataTemplate x:DataType="local:DynamicTableViewFilterChoice">
-                <TextBlock Text="{Binding Label}" />
-              </DataTemplate>
-            </ComboBox.ItemTemplate>
-          </ComboBox>
-          <TextBox Name="PART_ValueBox"
-                   PlaceholderText="{x:Static local:DynamicTableViewResources.FilterValue}"
-                   Text="{Binding FirstValueText, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
-                   IsVisible="{TemplateBinding IsValueInputVisible}" />
-          <NumericUpDown Name="PART_NumericValueBox"
-                         PlaceholderText="{x:Static local:DynamicTableViewResources.FilterValue}"
-                         Value="{Binding FirstNumericValue, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
-                         IsVisible="{TemplateBinding IsNumericValueInputVisible}" />
-          <TextBox Name="PART_SecondValueBox"
-                   PlaceholderText="{x:Static local:DynamicTableViewResources.FilterSecondValue}"
-                   Text="{Binding SecondValueText, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
-                   IsVisible="{TemplateBinding IsSecondValueInputVisible}" />
-          <NumericUpDown Name="PART_NumericSecondValueBox"
-                         PlaceholderText="{x:Static local:DynamicTableViewResources.FilterSecondValue}"
-                         Value="{Binding SecondNumericValue, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
-                         IsVisible="{TemplateBinding IsNumericSecondValueInputVisible}" />
-          <ComboBox Name="PART_ChoiceBox"
-                    HorizontalAlignment="Stretch"
-                    ItemsSource="{TemplateBinding FilterChoices}"
-                    SelectedItem="{Binding SelectedChoice, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
-                    IsVisible="{TemplateBinding IsSingleChoiceInputVisible}">
-            <ComboBox.ItemTemplate>
-              <DataTemplate x:DataType="local:DynamicTableViewFilterChoice">
-                <TextBlock Text="{Binding Label}" />
-              </DataTemplate>
-            </ComboBox.ItemTemplate>
-          </ComboBox>
-          <ListBox Name="PART_MultipleChoiceBox"
-                   HorizontalAlignment="Stretch"
-                   MaxHeight="240"
-                   ItemsSource="{TemplateBinding FilterChoices}"
-                   SelectionMode="Multiple"
-                   IsVisible="{TemplateBinding IsMultiChoiceInputVisible}">
-            <ListBox.ItemTemplate>
-              <DataTemplate x:DataType="local:DynamicTableViewFilterChoice">
-                <TextBlock Text="{Binding Label}" />
-              </DataTemplate>
-            </ListBox.ItemTemplate>
-          </ListBox>
-          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="{DynamicResource DynamicTableView.FlyoutSpacing}">
-            <Button Name="PART_ClearButton" Content="{x:Static local:DynamicTableViewResources.FilterClear}" />
-            <Button Name="PART_ApplyButton" Content="{x:Static local:DynamicTableViewResources.FilterApply}" />
-          </StackPanel>
-        </StackPanel>
-      </ControlTemplate>
-    </Setter>
-  </ControlTheme>
-  </Styles.Resources>
+        <ControlTheme x:Key="{x:Type local:DynamicTableViewFilterFlyout}" TargetType="local:DynamicTableViewFilterFlyout">
+            <Setter Property="Width" Value="{DynamicResource DynamicTableView.FilterFlyoutWidth}" />
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <StackPanel
+                        Width="{DynamicResource DynamicTableView.FilterFlyoutWidth}"
+                        HorizontalAlignment="Stretch"
+                        Spacing="{DynamicResource DynamicTableView.FlyoutSpacing}">
+                        <TextBlock FontWeight="SemiBold" Text="{TemplateBinding ColumnHeader}" />
+                        <ComboBox Name="PART_OperatorBox"
+                            HorizontalAlignment="Stretch"
+                            ItemsSource="{TemplateBinding OperatorChoices}"
+                            SelectedItem="{Binding SelectedOperatorChoice, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}">
+                            <ComboBox.ItemTemplate>
+                                <DataTemplate x:DataType="local:DynamicTableViewFilterChoice">
+                                    <TextBlock Text="{Binding Label}" />
+                                </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                        </ComboBox>
+                        <TextBox Name="PART_ValueBox"
+                            IsVisible="{TemplateBinding IsValueInputVisible}"
+                            PlaceholderText="{x:Static local:DynamicTableViewResources.FilterValue}"
+                            Text="{Binding FirstValueText, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" />
+                        <NumericUpDown Name="PART_NumericValueBox"
+                            IsVisible="{TemplateBinding IsNumericValueInputVisible}"
+                            PlaceholderText="{x:Static local:DynamicTableViewResources.FilterValue}"
+                            Value="{Binding FirstNumericValue, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" />
+                        <TextBox Name="PART_SecondValueBox"
+                            IsVisible="{TemplateBinding IsSecondValueInputVisible}"
+                            PlaceholderText="{x:Static local:DynamicTableViewResources.FilterSecondValue}"
+                            Text="{Binding SecondValueText, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" />
+                        <NumericUpDown Name="PART_NumericSecondValueBox"
+                            IsVisible="{TemplateBinding IsNumericSecondValueInputVisible}"
+                            PlaceholderText="{x:Static local:DynamicTableViewResources.FilterSecondValue}"
+                            Value="{Binding SecondNumericValue, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" />
+                        <ComboBox Name="PART_ChoiceBox"
+                            HorizontalAlignment="Stretch"
+                            IsVisible="{TemplateBinding IsSingleChoiceInputVisible}"
+                            ItemsSource="{TemplateBinding FilterChoices}"
+                            SelectedItem="{Binding SelectedChoice, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}">
+                            <ComboBox.ItemTemplate>
+                                <DataTemplate x:DataType="local:DynamicTableViewFilterChoice">
+                                    <TextBlock Text="{Binding Label}" />
+                                </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                        </ComboBox>
+                        <ListBox Name="PART_MultipleChoiceBox"
+                            MaxHeight="240"
+                            HorizontalAlignment="Stretch"
+                            IsVisible="{TemplateBinding IsMultiChoiceInputVisible}"
+                            ItemsSource="{TemplateBinding FilterChoices}"
+                            SelectionMode="Multiple">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate x:DataType="local:DynamicTableViewFilterChoice">
+                                    <TextBlock Text="{Binding Label}" />
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                        <StackPanel
+                            HorizontalAlignment="Right"
+                            Orientation="Horizontal"
+                            Spacing="{DynamicResource DynamicTableView.FlyoutSpacing}">
+                            <Button Name="PART_ClearButton" Content="{x:Static local:DynamicTableViewResources.FilterClear}" />
+                            <Button Name="PART_ApplyButton" Content="{x:Static local:DynamicTableViewResources.FilterApply}" />
+                        </StackPanel>
+                    </StackPanel>
+                </ControlTemplate>
+            </Setter>
+        </ControlTheme>
+    </Styles.Resources>
 
-  <Style Selector="Button.dynamic-table-view-filter-button">
-    <Setter Property="Background" Value="Transparent" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button /template/ ContentPresenter#PART_ContentPresenter">
-    <Setter Property="Background" Value="Transparent" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button:pointerover">
-    <Setter Property="Background" Value="Transparent" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button:pointerover">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button:pointerover /template/ ContentPresenter#PART_ContentPresenter">
-    <Setter Property="Background" Value="Transparent" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button:pressed /template/ ContentPresenter#PART_ContentPresenter">
-    <Setter Property="Background" Value="Transparent" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button:pressed /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button:focus /template/ ContentPresenter#PART_ContentPresenter">
-    <Setter Property="Background" Value="Transparent" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button:focus /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button:focus-visible:not(:pointerover) /template/ ContentPresenter#PART_ContentPresenter">
-    <Setter Property="Background" Value="{DynamicResource SystemControlBackgroundChromeMediumBrush}" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button:focus-visible:not(:pointerover) /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource SystemControlBackgroundChromeMediumBrush}" />
+    </Style>
 
-  <Style Selector="Button.dynamic-table-view-filter-button:pointerover PathIcon.dynamic-table-view-filter-icon">
-    <Setter Property="Foreground" Value="{DynamicResource SystemControlHighlightBaseMediumBrush}" />
-  </Style>
+    <Style Selector="Button.dynamic-table-view-filter-button:pointerover PathIcon.dynamic-table-view-filter-icon">
+        <Setter Property="Foreground" Value="{DynamicResource SystemControlHighlightBaseMediumBrush}" />
+    </Style>
 
-  <Style Selector="local|DynamicTableViewHeader.filtered /template/ PathIcon.dynamic-table-view-filter-icon">
-    <Setter Property="Foreground" Value="{DynamicResource ToggleButtonBackgroundChecked}" />
-  </Style>
+    <Style Selector="local|DynamicTableViewHeader.filtered /template/ PathIcon.dynamic-table-view-filter-icon">
+        <Setter Property="Foreground" Value="{DynamicResource ToggleButtonBackgroundChecked}" />
+    </Style>
 
-  <Style Selector="local|DynamicTableViewHeader.filtered /template/ Button.dynamic-table-view-filter-button:pointerover PathIcon.dynamic-table-view-filter-icon">
-    <Setter Property="Foreground" Value="{DynamicResource SystemControlHighlightBaseMediumBrush}" />
-  </Style>
+    <Style Selector="local|DynamicTableViewHeader.filtered /template/ Button.dynamic-table-view-filter-button:pointerover PathIcon.dynamic-table-view-filter-icon">
+        <Setter Property="Foreground" Value="{DynamicResource SystemControlHighlightBaseMediumBrush}" />
+    </Style>
 
-  <Style Selector="local|DynamicTableViewHeader.filtered /template/ Button.dynamic-table-view-filter-button:pressed PathIcon.dynamic-table-view-filter-icon">
-    <Setter Property="Foreground" Value="{DynamicResource ButtonForegroundPressed}" />
-  </Style>
+    <Style Selector="local|DynamicTableViewHeader.filtered /template/ Button.dynamic-table-view-filter-button:pressed PathIcon.dynamic-table-view-filter-icon">
+        <Setter Property="Foreground" Value="{DynamicResource ButtonForegroundPressed}" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view local|DynamicTableViewHeader">
-    <Setter Property="Padding" Value="{DynamicResource DynamicTableView.HeaderPadding}" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view local|DynamicTableViewHeader">
+        <Setter Property="Padding" Value="{DynamicResource DynamicTableView.HeaderPadding}" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewColumnHeader">
-    <Setter Property="Padding" Value="0" />
-    <Setter Property="VerticalContentAlignment" Value="Stretch" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewColumnHeader">
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="VerticalContentAlignment" Value="Stretch" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewCell">
-    <Setter Property="Padding" Value="{DynamicResource DynamicTableView.CellPadding}" />
-    <Setter Property="VerticalContentAlignment" Value="Center" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewCell">
+        <Setter Property="Padding" Value="{DynamicResource DynamicTableView.CellPadding}" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewRow">
-    <Setter Property="Padding" Value="0" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewRow">
+        <Setter Property="Padding" Value="0" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view /template/ ScrollViewer#PART_ScrollViewer /template/ DockPanel#ContentPanel &gt; Border">
-    <Setter Property="Padding" Value="0" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view /template/ ScrollViewer#PART_ScrollViewer /template/ DockPanel#ContentPanel &gt; Border">
+        <Setter Property="Padding" Value="0" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewColumnHeader /template/ Thumb#PART_Resizer">
-    <Setter Property="Width" Value="7" />
-    <Setter Property="Margin" Value="0" />
-    <Setter Property="IsVisible" Value="False" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewColumnHeader /template/ Thumb#PART_Resizer">
+        <Setter Property="Width" Value="7" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="IsVisible" Value="False" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewColumnHeader /template/ Thumb#PART_Resizer /template/ Rectangle">
-    <Setter Property="HorizontalAlignment" Value="Right" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewColumnHeader /template/ Thumb#PART_Resizer /template/ Rectangle">
+        <Setter Property="HorizontalAlignment" Value="Right" />
+    </Style>
 
-  <Style Selector="Thumb.dynamic-table-view-column-resize-grip">
-    <Setter Property="Template">
-      <ControlTemplate>
-        <Border Background="Transparent" />
-      </ControlTemplate>
-    </Setter>
-  </Style>
+    <Style Selector="Thumb.dynamic-table-view-column-resize-grip">
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border Background="Transparent" />
+            </ControlTemplate>
+        </Setter>
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewColumnHeader.dynamic-table-view-resize-pointerover">
-    <Setter Property="Cursor" Value="SizeWestEast" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewColumnHeader.dynamic-table-view-resize-pointerover">
+        <Setter Property="Cursor" Value="SizeWestEast" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view.dynamic-table-view-column-resizing">
-    <Setter Property="Cursor" Value="SizeWestEast" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view.dynamic-table-view-column-resizing">
+        <Setter Property="Cursor" Value="SizeWestEast" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view TableViewColumnHeader:pointerover:not(.filter-button-pointerover) /template/ ContentPresenter#PART_ContentPresenter">
-    <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view TableViewColumnHeader:pointerover:not(.filter-button-pointerover) /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view.grid-lines-horizontal TableViewRow">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,0,1" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-horizontal TableViewRow">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view.grid-lines-horizontal TableViewColumnHeader">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,0,1" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-horizontal TableViewColumnHeader">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
 
-  <Style Selector="TableView.dynamic-table-view.grid-lines-vertical TableViewCell">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,1,0" />
-  </Style>
-  <Style Selector="TableView.dynamic-table-view.grid-lines-vertical TableViewColumnHeader">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,1,0" />
-  </Style>
-  <Style Selector="TableView.dynamic-table-view.grid-lines-all TableViewCell">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,1,0" />
-  </Style>
-  <Style Selector="TableView.dynamic-table-view.grid-lines-all TableViewRow">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,0,1" />
-  </Style>
-  <Style Selector="TableView.dynamic-table-view.grid-lines-all TableViewColumnHeader">
-    <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
-    <Setter Property="BorderThickness" Value="0,0,1,1" />
-  </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-vertical TableViewCell">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,1,0" />
+    </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-vertical TableViewColumnHeader">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,1,0" />
+    </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-all TableViewCell">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,1,0" />
+    </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-all TableViewRow">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
+    <Style Selector="TableView.dynamic-table-view.grid-lines-all TableViewColumnHeader">
+        <Setter Property="BorderBrush" Value="{DynamicResource TableViewColumnHeaderSeparatorBackground}" />
+        <Setter Property="BorderThickness" Value="0,0,1,1" />
+    </Style>
 </Styles>

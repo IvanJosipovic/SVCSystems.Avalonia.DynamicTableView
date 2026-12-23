@@ -121,10 +121,15 @@ internal sealed partial class DynamicTableViewFilterFlyout : TemplatedControl
         RestoreMultipleChoiceSelection();
     }
 
-    partial void OnSelectedOperatorChoicePropertyChanged(DynamicTableViewFilterChoice? newValue)
+    protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)
     {
-        ClearValidationErrors();
-        UpdateInputVisibility();
+        base.OnPropertyChanged(change);
+
+        if (change.Property == SelectedOperatorChoiceProperty)
+        {
+            ClearValidationErrors();
+            UpdateInputVisibility();
+        }
     }
 
     private void UpdateInputVisibility()
