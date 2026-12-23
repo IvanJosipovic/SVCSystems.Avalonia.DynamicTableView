@@ -1,11 +1,10 @@
-﻿<Application
-    x:Class="SvcSystems.Avalonia.DynamicTableView.Sample.App"
-    xmlns="https://github.com/avaloniaui"
-    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:fluent="using:Avalonia.Themes.Fluent"
-    xmlns:table="using:SvcSystems.Avalonia.DynamicTableView">
-    <Application.Styles>
-        <fluent:FluentTheme />
-        <table:DynamicTableViewTheme />
-    </Application.Styles>
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:fluent="using:Avalonia.Themes.Fluent"
+             xmlns:table="using:SvcSystems.Avalonia.DynamicTableView"
+             x:Class="SvcSystems.Avalonia.DynamicTableView.Sample.App">
+  <Application.Styles>
+    <fluent:FluentTheme />
+    <table:DynamicTableViewTheme />
+  </Application.Styles>
 </Application>
