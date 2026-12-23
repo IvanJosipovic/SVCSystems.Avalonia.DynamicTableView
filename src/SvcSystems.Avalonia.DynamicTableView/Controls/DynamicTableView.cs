@@ -17,11 +17,11 @@ public sealed partial class DynamicTableView : TableView
     public partial IDynamicTableViewSource? Source { get; set; }
 
     /// <summary>Gets or sets which row and column separators are drawn. Defaults to no separators.</summary>
-    [GeneratedStyledProperty(DynamicTableViewGridLinesVisibility.None)]
+    [GeneratedStyledProperty(DefaultValue = DynamicTableViewGridLinesVisibility.None)]
     public partial DynamicTableViewGridLinesVisibility GridLinesVisibility { get; set; }
 
     /// <summary>Gets or sets how text wraps in cells using the default text template. Defaults to <see cref="TextWrapping.NoWrap"/>.</summary>
-    [GeneratedStyledProperty(TextWrapping.NoWrap)]
+    [GeneratedStyledProperty(DefaultValue = TextWrapping.NoWrap)]
     public partial TextWrapping CellTextWrapping { get; set; }
 
     /// <summary>Gets or sets how text is trimmed in cells using the default text template. Defaults to no trimming.</summary>
@@ -29,7 +29,7 @@ public sealed partial class DynamicTableView : TableView
     public partial TextTrimming? CellTextTrimming { get; set; }
 
     /// <summary>Gets or sets the maximum lines shown in cells using the default text template. Defaults to one line; zero means unlimited.</summary>
-    [GeneratedStyledProperty(1, Validate = nameof(ValidateCellMaxLines))]
+    [GeneratedStyledProperty(DefaultValue = 1, ValidateMethodName = nameof(ValidateCellMaxLines))]
     public partial int CellMaxLines { get; set; }
 
     private static bool ValidateCellMaxLines(int value)
@@ -156,8 +156,11 @@ public sealed partial class DynamicTableView : TableView
         QueueScrollRestore();
     }
 
-    partial void OnPropertyChangedOverride(AvaloniaPropertyChangedEventArgs change)
+    /// <inheritdoc />
+    protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)
     {
+        base.OnPropertyChanged(change);
+
         if (change.Property == SourceProperty)
             AttachSource(change.GetNewValue<IDynamicTableViewSource?>());
         else if (change.Property == TableView.CanUserResizeColumnsProperty)
